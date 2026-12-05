@@ -20,6 +20,10 @@
 </p>
 
 <p align="center">
+  <a href="https://glama.ai/mcp/servers/respira-press/respira-wordpress-mcp"><img width="380" height="200" src="https://glama.ai/mcp/servers/respira-press/respira-wordpress-mcp/badge" alt="respira-press/respira-wordpress-mcp MCP server on Glama" /></a>
+</p>
+
+<p align="center">
   <a href="https://www.respira.press">Website</a> •
   <a href="https://www.respira.press/docs">Docs</a> •
   <a href="https://www.respira.press/plugin">Plugin</a> •
@@ -509,7 +513,7 @@ Report vulnerabilities to security@respira.press. Full policy in [SECURITY.md](.
 | **npm** | [`@respira/wordpress-mcp-server`](https://www.npmjs.com/package/@respira/wordpress-mcp-server) |
 | **Official MCP Registry** | `io.github.webmyc/respira-wordpress` |
 | **Smithery** | [smithery.ai](https://smithery.ai) |
-| **Glama** | [glama.ai/mcp/servers](https://glama.ai/mcp/servers) |
+| **Glama** | [respira-press/respira-wordpress-mcp](https://glama.ai/mcp/servers/respira-press/respira-wordpress-mcp): browse the tools, check the quality score, and try the server in the MCP Inspector |
 | **mcp.so** | [mcp.so](https://mcp.so) |
 | **cursor.directory** | [cursor.directory](https://cursor.directory) |
 
