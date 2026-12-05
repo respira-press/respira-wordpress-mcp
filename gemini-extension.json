@@ -1,0 +1,26 @@
+{
+  "name": "respira-wordpress",
+  "version": "1.0.0",
+  "description": "Read and edit a live WordPress site in its own page builder (Elementor, Divi, Bricks, Gutenberg and 15 more), with draft copies, snapshots and undo.",
+  "mcpServers": {
+    "respira-wordpress": {
+      "command": "npx",
+      "args": ["-y", "@respira/wordpress-mcp-server"]
+    }
+  },
+  "contextFileName": "GEMINI.md",
+  "settings": [
+    {
+      "name": "WordPress site URL",
+      "description": "Your site address, for example https://example.com. The site needs the Respira plugin (https://www.respira.press/plugin).",
+      "envVar": "WORDPRESS_URL",
+      "sensitive": false
+    },
+    {
+      "name": "Respira API key",
+      "description": "Starts with respira_. Create it in wp-admin under Respira > API Keys.",
+      "envVar": "WORDPRESS_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
