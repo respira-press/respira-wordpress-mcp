@@ -3,7 +3,10 @@
     "respira-wordpress": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "@respira/wordpress-mcp-server"]
+      "args": [
+        "-y",
+        "@respira/wordpress-mcp-server@8.9.10"
+      ]
     }
   }
 }

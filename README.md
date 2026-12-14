@@ -368,7 +368,7 @@ export WORDPRESS_API_KEY="respira_your_key"
 This repository is also the source of the Respira plugin for Grok Build. The plugin is small on purpose. It ships two files and nothing else:
 
 - `.grok-plugin/plugin.json`, the manifest.
-- `.mcp.json`, one MCP server definition: `npx -y @respira/wordpress-mcp-server`, the same package this README describes.
+- `.mcp.json`, one MCP server definition: `npx -y @respira/wordpress-mcp-server@8.9.10`, the same package this README describes, pinned to an exact published version. The version moves only in a new commit here, so the commit a marketplace pins is the code that runs.
 
 It has no skills, no commands, no agents, no hooks and no install scripts.
 
